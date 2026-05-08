@@ -19,4 +19,4 @@
 - Retail Database System (SQL)
 
 ## 📫 Connect with me
-- LinkedIn: [your link]
+- LinkedIn: [https://www.linkedin.com/in/hibaq-dahir/]
